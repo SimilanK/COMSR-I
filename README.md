@@ -1,2 +1,2 @@
 # COMSR-I
-Flightcom essencials hardware+ .ioc. For CANSR-I
+Flightcom essentials hardware+ .ioc. For CANSR-I
