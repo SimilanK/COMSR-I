@@ -14,3 +14,7 @@ COMSR-I/
 # fab output
 /gerbers/
 /production/
+
+# local / review
+.claude/
+delete me/
