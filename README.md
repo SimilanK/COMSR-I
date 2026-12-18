@@ -12,7 +12,5 @@ STM32U575 flight computer main board. 50 × 75 mm, 4-layer, JLCPCB. KiCad 9.
 | `bom/` | BOM cost + interactive BOM (`ibom.html`) |
 | `Manufacturing/` | Gerbers, drill, CPL |
 | `docs/datasheets/` | Datasheet index for every part on the board |
-| `docs/design-notes/` | Design review, pin map, layout notes |
 | `docs/references/` | PCB design tutorial |
-
-Open `Main board.kicad_pro` in KiCad. Library paths use `${KIPRJMOD}`, no setup needed.
+Open `Main board.kicad_pro` in KiCad. Library paths use `${KIPRJMOD}`, no setup needed (?). 
